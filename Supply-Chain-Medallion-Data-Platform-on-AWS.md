@@ -1,5 +1,3 @@
-# Supply Chain Medallion Data Platform on AWS
-
 ## Overview
 
 An end-to-end supply chain analytics data platform built using AWS
